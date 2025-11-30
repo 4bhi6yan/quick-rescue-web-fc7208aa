@@ -1,0 +1,111 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 216 15% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 216 15% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 216 15% 15%;
+
+    --primary: 186 70% 45%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 210 20% 96%;
+    --secondary-foreground: 216 15% 15%;
+
+    --muted: 210 20% 96%;
+    --muted-foreground: 216 8% 55%;
+
+    --accent: 186 70% 45%;
+    --accent-foreground: 0 0% 100%;
+
+    --emergency: 10 90% 60%;
+    --emergency-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 214 20% 90%;
+    --input: 214 20% 90%;
+    --ring: 186 70% 45%;
+
+    --radius: 0.75rem;
+
+    --stat-up: 142 76% 36%;
+    --stat-down: 0 84% 60%;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 186 70% 45%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 210 20% 96%;
+    --sidebar-accent-foreground: 216 15% 15%;
+    --sidebar-border: 214 20% 90%;
+    --sidebar-ring: 186 70% 45%;
+
+    /* Transitions */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .dark {
+    --background: 216 25% 10%;
+    --foreground: 210 20% 96%;
+
+    --card: 216 20% 14%;
+    --card-foreground: 210 20% 96%;
+
+    --popover: 216 20% 14%;
+    --popover-foreground: 210 20% 96%;
+
+    --primary: 186 70% 50%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 216 15% 20%;
+    --secondary-foreground: 210 20% 96%;
+
+    --muted: 216 15% 20%;
+    --muted-foreground: 216 8% 65%;
+
+    --accent: 186 70% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    --emergency: 10 90% 60%;
+    --emergency-foreground: 0 0% 100%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 216 15% 20%;
+    --input: 216 15% 20%;
+    --ring: 186 70% 50%;
+
+    --sidebar-background: 216 20% 14%;
+    --sidebar-foreground: 210 20% 96%;
+    --sidebar-primary: 186 70% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 216 15% 20%;
+    --sidebar-accent-foreground: 210 20% 96%;
+    --sidebar-border: 216 15% 20%;
+    --sidebar-ring: 186 70% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
